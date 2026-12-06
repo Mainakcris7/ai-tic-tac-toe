@@ -1,0 +1,49 @@
+:root {
+  --bg: #0a0c12;
+  --surface: #121622;
+  --surface-elevated: #181d2c;
+  --surface-hover: #1e2538;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-primary: #f4f6fb;
+  --text-secondary: #8c96ad;
+  --text-muted: #596278;
+  --accent-x: #38bdf8;
+  --accent-x-soft: rgba(56, 189, 248, 0.14);
+  --accent-o: #fb923c;
+  --accent-o-soft: rgba(251, 146, 60, 0.14);
+  --accent-draw: #a78bfa;
+  --accent-draw-soft: rgba(167, 139, 250, 0.14);
+  --accent-ok: #34d399;
+  --accent-err: #f87171;
+  --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 50% -15%, rgba(56, 189, 248, 0.11), transparent 48%),
+    radial-gradient(circle at 85% 90%, rgba(251, 146, 60, 0.07), transparent 42%),
+    var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+}
